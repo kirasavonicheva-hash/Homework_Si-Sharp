@@ -74,7 +74,7 @@ namespace Integrator
 
             Console.WriteLine("Задание.2 Сходимость на Гауссовом колоколе (f(x) = e^(-x^2) на [0; 1])");
             Func<double, double> fGauss = x => Math.Exp(-x * x);
-            double exactGauss = 0.746824132812427; // точное значение ∫₀¹ e^(-x²) dx
+            double exactGauss = 0.746824132812427; 
 
             Console.WriteLine(" n  |  Трапеции  | Ошибка трап. |   Симпсон   | Ошибка Симп. | Падение ошибки (Т / С)");
             Console.WriteLine(new string('-', 86));
